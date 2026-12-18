@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spark Academy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f0f4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 380px;
+    text-align: center;
+    box-shadow: 0 5px 25px #ccd3e5;
+}
+h1 { color: #2456c5; }
+input {
+    width: 90%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    background: #2456c5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+}
+.section {
+    display: none;
+}
+.card {
+    background: #eaf0ff;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 12px;
+    color: #2456c5;
+    font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="login">
+    <h1>⚡ Spark Academy</h1>
+    <p>Welcome to your learning platform</p>
+
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="loginUser()">Login</button>
+    <p id="message"></p>
+</div>
+
+<div class="container section" id="dashboard">
+    <h1>Welcome to Spark Academy</h1>
+
+    <div class="card" onclick="alert('Maths Lectures')">
+        📘 Maths Lectures
+    </div>
+
+    <div class="card" onclick="alert('English Lectures')">
+        📗 English Lectures
+    </div>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script>
+function loginUser() {
+    document.getElementById("message").innerText =
+    "Authentication will be connected in the next development stage.";
+}
+
+function logout() {
+    document.getElementById("dashboard").style.display = "none";
+    document.getElementById("login").style.display = "block";
+}
+</script>
+
+</body>
+</html>
