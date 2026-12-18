@@ -1,10 +1,12 @@
-Spark Academy 
+function loginUser() {
 
-⚡ Spark Academy 
+const username = document.getElementById("username").value.trim(); const password = document.getElementById("password").value; const message = document.getElementById("message"); if (username === "" || password === "") { message.innerText = "Please enter username and password."; return; } message.innerText = "Authentication is not configured yet."; 
 
-Welcome to your learning platform
+}
 
-<input id="username" placeholder="Username"> <input id="password" type="password" placeholder="Password"> <button onclick="loginUser()">Login</button> <p id="message" class="message"></p> 
+function logout() {
 
-Welcome to Spark Academy <div class="card"> 📘 Maths Lectures </div> <div class="card"> 📗 English Lectures </div> <button onclick="logout()">Logout</button> 
+document.getElementById("dashboard").style.display = "none"; document.getElementById("login").style.display = "block"; 
+
+}
 
